@@ -1,0 +1,15 @@
+{
+  "name": "jurinitial",
+  "description": "Le plugin Jurinitial, pour chercher et vérifier le droit français et européen dans Claude.",
+  "owner": {
+    "name": "Initial",
+    "url": "https://www.initial.legal"
+  },
+  "plugins": [
+    {
+      "name": "jurinitial",
+      "source": "./plugins/jurinitial",
+      "description": "Guide d’utilisation de Jurinitial : choisir la bonne base, bien formuler, chercher, lire et vérifier une décision ou un texte avant de le citer. S’utilise avec le connecteur Jurinitial."
+    }
+  ]
+}
