@@ -27,9 +27,11 @@ Utiliser des termes abstraits et des références publiques. Ne transmettre aucu
 Le connecteur suffit pour chercher. Ce plugin est facultatif : il apprend à Claude à bien s’en servir.
 
 1. **Le connecteur d’abord.** Dans Claude, ouvrir « Plug-ins », « Ajouter », « Ajouter un connecteur personnalisé ». Nom : Jurinitial. Adresse : https://jurinitial.initial.legal/mcp. Garder la connexion OAuth, puis choisir « Créer un compte » ou se connecter. La formule gratuite n’accepte qu’un connecteur de ce type. Avec Team ou Enterprise, un propriétaire de l’organisation l’ajoute d’abord, puis chacun se connecte.
-2. **Le plugin ensuite.** Au même endroit (« Plug-ins », « Ajouter »), choisir l’ajout d’une marketplace (« Add marketplace » en anglais) et coller https://github.com/initial-legal/jurinitial-plugin. Ajouter ensuite le plugin Jurinitial qui apparaît.
-3. **Les mises à jour.** Dans cette marketplace, activer la synchronisation automatique (« Sync automatically »). Sinon, le bouton « Check for updates » cherche la dernière version.
+2. **Le plugin ensuite.** Au même endroit (« Plug-ins », « Ajouter »), choisir « Ajouter une marketplace » et coller https://github.com/initial-legal/jurinitial-plugin. Laisser « Synchroniser automatiquement » activé, cliquer sur « Synchro », puis sur « Ajouter » dans la page du plugin Jurinitial.
+3. **Les mises à jour.** Avec « Synchroniser automatiquement » activé, les nouvelles versions arrivent seules, sans fichier à importer.
 4. Dans une nouvelle conversation, activer Jurinitial (bouton « + », « Connecteurs »), puis demander « démarre Jurinitial » ou « comment utiliser Jurinitial ? ».
+
+Si Claude est en anglais : « Plugins », « Add », « Add marketplace », réglage « Sync automatically ».
 
 **Plugin déjà importé par fichier ?** Il ne se met pas à jour seul. Le retirer, puis suivre l’étape 2.
 
